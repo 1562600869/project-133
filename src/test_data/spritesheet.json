@@ -1,0 +1,138 @@
+{
+  "sprite_width": 32,
+  "sprite_height": 32,
+  "sheet_width": 128,
+  "sheet_height": 128,
+  "grid_cols": 4,
+  "grid_rows": 4,
+  "sprites": [
+    {
+      "index": 0,
+      "name": "test_00_red.png",
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 1,
+      "name": "test_01_green.png",
+      "x": 32,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 2,
+      "name": "test_02_blue.png",
+      "x": 64,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 3,
+      "name": "test_03_yellow.png",
+      "x": 96,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 4,
+      "name": "test_04_magenta.png",
+      "x": 0,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 5,
+      "name": "test_05_cyan.png",
+      "x": 32,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 6,
+      "name": "test_06_orange.png",
+      "x": 64,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 7,
+      "name": "test_07_purple.png",
+      "x": 96,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 8,
+      "name": "test_08_red_diag.png",
+      "x": 0,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 9,
+      "name": "test_09_green_diag.png",
+      "x": 32,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 10,
+      "name": "test_10_blue_diag.png",
+      "x": 64,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 11,
+      "name": "test_11_yellow_diag.png",
+      "x": 96,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 12,
+      "name": "test_12_red_border.png",
+      "x": 0,
+      "y": 96,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 13,
+      "name": "test_13_green_circle.png",
+      "x": 32,
+      "y": 96,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 14,
+      "name": "test_14_blue_cross.png",
+      "x": 64,
+      "y": 96,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "index": 15,
+      "name": "test_15_gray_border.png",
+      "x": 96,
+      "y": 96,
+      "width": 32,
+      "height": 32
+    }
+  ]
+}
