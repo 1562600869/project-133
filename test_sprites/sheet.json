@@ -1,0 +1,96 @@
+{
+  "spritesheet": {
+    "width": 128,
+    "height": 128,
+    "sprite_width": 32,
+    "sprite_height": 32,
+    "grid_cols": 4,
+    "grid_rows": 4
+  },
+  "sprites": [
+    {
+      "name": "sprite_00.png",
+      "x": 0,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_01.png",
+      "x": 32,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_02.png",
+      "x": 64,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_03.png",
+      "x": 96,
+      "y": 0,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_04.png",
+      "x": 0,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_05.png",
+      "x": 32,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_06.png",
+      "x": 64,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_07.png",
+      "x": 96,
+      "y": 32,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_08.png",
+      "x": 0,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_09.png",
+      "x": 32,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_10.png",
+      "x": 64,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    },
+    {
+      "name": "sprite_11.png",
+      "x": 96,
+      "y": 64,
+      "width": 32,
+      "height": 32
+    }
+  ]
+}
